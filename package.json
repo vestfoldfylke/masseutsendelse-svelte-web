@@ -16,33 +16,33 @@
     "lint:fix": "npx @biomejs/biome check --write"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.3",
-    "@sveltejs/adapter-node": "^5.5.7",
-    "@sveltejs/kit": "^2.70.3",
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@types/leaflet": "^1.9.22",
-    "@types/node": "^26.6.5",
+    "@biomejs/biome": "2.6.10",
+    "@sveltejs/adapter-node": "^5.5.8",
+    "@sveltejs/kit": "^2.70.4",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.11",
     "@vitest/browser-playwright": "^5.0.5",
-    "playwright": "^1.64.1",
-    "svelte": "^5.57.3",
-    "svelte-check": "^4.7.7",
+    "playwright": "^1.65.2",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.2",
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "@digdir/designsystemet-css": "^1.23.0",
-    "@digdir/designsystemet-web": "^1.23.0",
+    "@digdir/designsystemet-css": "^1.25.0",
+    "@digdir/designsystemet-web": "^1.25.0",
     "@mapbox/togeojson": "^0.16.2",
-    "@toast-ui/editor": "^3.2.2",
-    "@turf/area": "^7.4.0",
+    "@toast-ui/editor": "^3.2.3",
+    "@turf/area": "^7.5.1",
     "@turf/helpers": "^7.4.0",
     "@vestfoldfylke/loglady": "^2.1.0",
     "@vtfk/sjablong": "^1.1.0",
     "dxf-parser": "^1.1.2",
     "export-from-json": "^1.8.2",
     "leaflet": "^1.9.4",
-    "proj4": "^2.22.0"
+    "proj4": "^2.23.0"
   },
   "overrides": {
     "dompurify": "^3.4.17"
