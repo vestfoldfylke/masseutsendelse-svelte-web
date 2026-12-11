@@ -1,8 +1,8 @@
 <script lang="ts">
   import Sjablong from "@vtfk/sjablong";
   import { untrack } from "svelte";
-  import { AppError, type ErrorLike } from "$lib/errors/AppError";
-  import { deepMerge, getPath, setPath, unsetPath } from "$lib/objectUtils";
+  import { AppError, type ErrorLike } from "#lib/errors/AppError.ts";
+  import { deepMerge, getPath, setPath, unsetPath } from "#lib/objectUtils.ts";
   import ErrorField from "./errors/ErrorField.svelte";
 
   type FlattenedSchemaProperty = {

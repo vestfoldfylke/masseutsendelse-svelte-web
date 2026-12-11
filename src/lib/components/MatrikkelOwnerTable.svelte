@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Andel, Owner } from "$lib/types/dispatch.types";
+  import type { Andel, Owner } from "#lib/types/dispatch.types.ts";
 
   type OwnerTableType = "included" | "excluded";
 

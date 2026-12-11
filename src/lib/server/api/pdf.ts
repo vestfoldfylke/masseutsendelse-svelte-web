@@ -1,6 +1,6 @@
 import type { RequestEvent } from "@sveltejs/kit";
-import { deepMerge } from "$lib/objectUtils";
-import type { PdfPreviewRequest, PdfPreviewResponse } from "$lib/types/pdf.types";
+import { deepMerge } from "#lib/objectUtils.ts";
+import type { PdfPreviewRequest, PdfPreviewResponse } from "#lib/types/pdf.types.ts";
 import { callApi } from "./client";
 
 export const getPdfPreview = async (event: RequestEvent, req: PdfPreviewRequest): Promise<string> => {

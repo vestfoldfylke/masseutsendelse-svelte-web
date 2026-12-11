@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { exportOwnersToCsv } from "$lib/dispatch/exportOwners";
-  import type { Dispatch, Owner } from "$lib/types/dispatch.types";
+  import { exportOwnersToCsv } from "#lib/dispatch/exportOwners.ts";
+  import type { Dispatch, Owner } from "#lib/types/dispatch.types.ts";
   import Loading from "../Loading.svelte";
   import DispatchMap from "../Map.svelte";
   import MatrikkelOwnerTable from "../MatrikkelOwnerTable.svelte";

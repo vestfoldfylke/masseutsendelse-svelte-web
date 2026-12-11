@@ -1,7 +1,7 @@
 <script lang="ts">
-  import type { Dispatch, DispatchStatus } from "$lib/types/dispatch.types";
-  import type { Template } from "$lib/types/template.types";
-  import type { UploadedFileData } from "$lib/types/upload.types";
+  import type { Dispatch, DispatchStatus } from "#lib/types/dispatch.types.ts";
+  import type { Template } from "#lib/types/template.types.ts";
+  import type { UploadedFileData } from "#lib/types/upload.types.ts";
   import DispatchStatusSelect from "../DispatchStatusSelect.svelte";
   import SchemaFields from "../SchemaFields.svelte";
   import UploadField from "../uploader/UploadField.svelte";

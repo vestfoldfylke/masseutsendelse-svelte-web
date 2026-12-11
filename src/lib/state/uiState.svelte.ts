@@ -1,4 +1,4 @@
-import type { ErrorLike } from "$lib/errors/AppError";
+import type { ErrorLike } from "#lib/errors/AppError.ts";
 
 type LoadingModalState = {
   title?: string;

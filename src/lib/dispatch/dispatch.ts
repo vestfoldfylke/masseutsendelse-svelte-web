@@ -1,4 +1,4 @@
-import type { Dispatch } from "$lib/types/dispatch.types";
+import type { Dispatch } from "#lib/types/dispatch.types.ts";
 
 export const createEmptyDispatch = (): Dispatch => ({
   title: "",

@@ -1,5 +1,5 @@
 import toGeoJSON from "@mapbox/togeojson";
-import type { PolygonShape } from "$lib/types/polyparser.types";
+import type { PolygonShape } from "#lib/types/polyparser.types.ts";
 import { AppError } from "../../errors/AppError";
 
 /**

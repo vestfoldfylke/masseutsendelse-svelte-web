@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { invalidateAll } from "$app/navigation";
-  import { requestPdfPreview, saveTemplate } from "$lib/client/templateApi";
-  import TemplateEditor from "$lib/components/TemplateEditor.svelte";
-  import { prettifyDateTime } from "$lib/helpers";
-  import { uiState } from "$lib/state/uiState.svelte";
-  import type { SortDirection } from "$lib/types/table.types";
-  import type { Template } from "$lib/types/template.types";
+  import { requestPdfPreview, saveTemplate } from "#lib/client/templateApi.ts";
+  import TemplateEditor from "#lib/components/TemplateEditor.svelte";
+  import { prettifyDateTime } from "#lib/helpers.ts";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
+  import type { SortDirection } from "#lib/types/table.types.ts";
+  import type { Template } from "#lib/types/template.types.ts";
+  import { refreshAll } from "$app/navigation";
   import type { PageProps } from "./$types";
 
   let { data }: PageProps = $props();
@@ -95,7 +95,7 @@
   const handleSaveTemplate = async (template: Template): Promise<void> => {
     try {
       await saveTemplate(template);
-      await invalidateAll();
+      await refreshAll();
     } catch (err) {
       uiState.globalError = err as never;
     }

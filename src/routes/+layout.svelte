@@ -1,12 +1,12 @@
 <script lang="ts">
   import "../app.css";
   import "@digdir/designsystemet-web";
-  import ErrorModal from "$lib/components/errors/ErrorModal.svelte";
-  import GuideModal from "$lib/components/GuideModal.svelte";
-  import Header from "$lib/components/Header.svelte";
-  import LoadingModal from "$lib/components/modals/LoadingModal.svelte";
-  import PdfPreviewModal from "$lib/components/modals/PdfPreviewModal.svelte";
-  import { uiState } from "$lib/state/uiState.svelte";
+  import ErrorModal from "#lib/components/errors/ErrorModal.svelte";
+  import GuideModal from "#lib/components/GuideModal.svelte";
+  import Header from "#lib/components/Header.svelte";
+  import LoadingModal from "#lib/components/modals/LoadingModal.svelte";
+  import PdfPreviewModal from "#lib/components/modals/PdfPreviewModal.svelte";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
   import type { LayoutProps } from "./$types";
 
   let { data, children }: LayoutProps = $props();

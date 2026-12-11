@@ -1,7 +1,7 @@
 import type { RequestEvent } from "@sveltejs/kit";
 import { logger } from "@vestfoldfylke/loglady";
-import { dev } from "$app/environment";
-import type { AuthenticatedUser, ClientPrincipal } from "$lib/types/auth.types";
+import type { AuthenticatedUser, ClientPrincipal } from "#lib/types/auth.types.ts";
+import { dev } from "$app/env";
 
 export const CLIENT_PRINCIPAL_HEADER = "x-ms-client-principal";
 const ACCESS_TOKEN_HEADER = "x-ms-token-aad-access-token";

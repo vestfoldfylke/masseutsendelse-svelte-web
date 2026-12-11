@@ -1,4 +1,4 @@
-import type { Coordinate } from "$lib/types/polyparser.types";
+import type { Coordinate } from "#lib/types/polyparser.types.ts";
 
 export type MatrikkelEnhet = {
   epsg: string;

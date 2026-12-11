@@ -1,7 +1,7 @@
 import type { RequestEvent } from "@sveltejs/kit";
-import { AppError } from "$lib/errors/AppError";
-import { getMatrikkelProxyClientId } from "$lib/server/config";
-import type { Coordinate } from "$lib/types/polyparser.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { getMatrikkelProxyClientId } from "#lib/server/config.ts";
+import type { Coordinate } from "#lib/types/polyparser.types.ts";
 import { callApi } from "./client";
 
 export type MatrikkelContext = {

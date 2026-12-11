@@ -1,6 +1,6 @@
 // See https://svelte.dev/docs/kit/types#app.d.ts
 // for information about these interfaces
-import type { AuthenticatedUser } from "$lib/types/auth.types";
+import type { AuthenticatedUser } from "#lib/types/auth.types.ts";
 
 declare global {
   namespace App {

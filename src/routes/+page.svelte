@@ -1,8 +1,8 @@
 <script lang="ts">
+  import { fetchMatrikkelEnrichment, saveDispatch } from "#lib/client/dispatchApi.ts";
+  import { requestPdfPreview } from "#lib/client/templateApi.ts";
+  import DispatchEditor from "#lib/components/DispatchEditor.svelte";
   import { goto } from "$app/navigation";
-  import { fetchMatrikkelEnrichment, saveDispatch } from "$lib/client/dispatchApi";
-  import { requestPdfPreview } from "$lib/client/templateApi";
-  import DispatchEditor from "$lib/components/DispatchEditor.svelte";
   import type { PageProps } from "./$types";
 
   let { data }: PageProps = $props();

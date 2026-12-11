@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { UploadedFileData } from "$lib/types/upload.types";
+  import type { UploadedFileData } from "#lib/types/upload.types.ts";
   import FileIcon from "./FileIcon.svelte";
 
   type Props = {

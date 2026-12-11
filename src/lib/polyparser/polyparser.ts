@@ -1,7 +1,7 @@
 import turfArea from "@turf/area";
 import { polygon as turfPolygon } from "@turf/helpers";
 import proj4 from "proj4";
-import type { Coordinate, Extremes, ParsedPolygon, ParsedPolygonFile } from "$lib/types/polyparser.types";
+import type { Coordinate, Extremes, ParsedPolygon, ParsedPolygonFile } from "#lib/types/polyparser.types.ts";
 import { AppError } from "../errors/AppError";
 import { parse as parseDxf } from "./parsers/dxf";
 import { parse as parseKml } from "./parsers/kml";

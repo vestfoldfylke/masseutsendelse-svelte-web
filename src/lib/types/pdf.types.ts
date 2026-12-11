@@ -1,5 +1,5 @@
-import type { Template } from "$lib/types/template.types";
-import type { UploadedFileData } from "$lib/types/upload.types";
+import type { Template } from "#lib/types/template.types.ts";
+import type { UploadedFileData } from "#lib/types/upload.types.ts";
 
 export type PdfPreviewRequest = {
   attachments?: UploadedFileData[];

@@ -5,12 +5,12 @@
   import markerIconRetinaUrl from "leaflet/dist/images/marker-icon-2x.png";
   import markerShadowUrl from "leaflet/dist/images/marker-shadow.png";
   import { onMount } from "svelte";
-  import eastBoundIcon from "$lib/assets/icons/east-bound.svg";
-  import northBoundIcon from "$lib/assets/icons/north-bound.svg";
-  import southBoundIcon from "$lib/assets/icons/south-bound.svg";
-  import westBoundIcon from "$lib/assets/icons/west-bound.svg";
-  import { swapXY, transformCoordinates } from "$lib/polyparser/polyparser";
-  import type { Coordinate, Extremes, ParsedPolygon, ParsedPolygonFile } from "$lib/types/polyparser.types";
+  import eastBoundIcon from "#lib/assets/icons/east-bound.svg";
+  import northBoundIcon from "#lib/assets/icons/north-bound.svg";
+  import southBoundIcon from "#lib/assets/icons/south-bound.svg";
+  import westBoundIcon from "#lib/assets/icons/west-bound.svg";
+  import { swapXY, transformCoordinates } from "#lib/polyparser/polyparser.ts";
+  import type { Coordinate, Extremes, ParsedPolygon, ParsedPolygonFile } from "#lib/types/polyparser.types.ts";
   import Loading from "./Loading.svelte";
 
   type Props = {

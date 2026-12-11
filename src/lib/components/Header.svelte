@@ -1,7 +1,7 @@
 <script lang="ts">
+  import headerLogo from "#lib/assets/header_logo.svg";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
   import { page } from "$app/state";
-  import headerLogo from "$lib/assets/header_logo.svg";
-  import { uiState } from "$lib/state/uiState.svelte";
 
   type Props = {
     user: { name: string };

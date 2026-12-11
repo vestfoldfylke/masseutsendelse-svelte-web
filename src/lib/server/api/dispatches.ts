@@ -1,6 +1,6 @@
 import type { RequestEvent } from "@sveltejs/kit";
-import { removeKeys } from "$lib/objectUtils";
-import type { Dispatch } from "$lib/types/dispatch.types";
+import { removeKeys } from "#lib/objectUtils.ts";
+import type { Dispatch } from "#lib/types/dispatch.types.ts";
 import { callApi } from "./client";
 
 const DISPATCH_WRITE_ONLY_KEYS: string[] = ["validatedArchivenumber", "createdTimestamp", "createdBy", "createdById", "modifiedTimestamp", "modifiedBy", "modifiedById"];

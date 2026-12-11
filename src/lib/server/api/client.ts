@@ -1,10 +1,10 @@
 import type { RequestEvent } from "@sveltejs/kit";
 import { logger } from "@vestfoldfylke/loglady";
-import { dev } from "$app/environment";
-import { AppError } from "$lib/errors/AppError";
-import { getAccessTokenValue } from "$lib/server/auth";
-import { getMasseutsendelseApiBaseUrl } from "$lib/server/config";
-import type { ApiErrorBody } from "$lib/types/api.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { getAccessTokenValue } from "#lib/server/auth.ts";
+import { getMasseutsendelseApiBaseUrl } from "#lib/server/config.ts";
+import type { ApiErrorBody } from "#lib/types/api.types.ts";
+import { dev } from "$app/env";
 
 type ApiRequestOptions = {
   method?: "GET" | "POST" | "PUT" | "DELETE";

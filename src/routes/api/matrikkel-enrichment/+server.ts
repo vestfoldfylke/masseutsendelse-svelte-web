@@ -1,8 +1,7 @@
-import { json } from "@sveltejs/kit";
-import { AppError } from "$lib/errors/AppError";
-import { enrichDispatchWithMatrikkelData } from "$lib/server/matrikkelEnrichment";
-import type { MatrikkelEnhet } from "$lib/types/matrikkel.types";
-import type { EnrichedMatrikkelData, MatrikkelEnrichmentStreamEvent } from "$lib/types/matrikkelEnrichment.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { enrichDispatchWithMatrikkelData } from "#lib/server/matrikkelEnrichment.ts";
+import type { MatrikkelEnhet } from "#lib/types/matrikkel.types.ts";
+import type { EnrichedMatrikkelData, MatrikkelEnrichmentStreamEvent } from "#lib/types/matrikkelEnrichment.types.ts";
 import type { RequestHandler } from "./$types";
 
 type MatrikkelEnrichmentRequestBody = {
@@ -19,7 +18,7 @@ export const POST: RequestHandler = async (event) => {
   const body: MatrikkelEnrichmentRequestBody = await event.request.json();
 
   if (!body.polygons || !Array.isArray(body.polygons) || body.polygons.length === 0) {
-    return json({ title: "Ugyldig forespørsel", message: "polygons må være en ikke-tom liste" }, { status: 400 });
+    return Response.json({ title: "Ugyldig forespørsel", message: "polygons må være en ikke-tom liste" }, { status: 400 });
   }
 
   const polygons: MatrikkelEnhet[] = body.polygons;

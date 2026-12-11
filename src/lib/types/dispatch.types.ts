@@ -1,6 +1,6 @@
-import type { ParsedPolygonFile } from "$lib/types/polyparser.types";
-import type { Template } from "$lib/types/template.types";
-import type { UploadedFileData } from "$lib/types/upload.types";
+import type { ParsedPolygonFile } from "#lib/types/polyparser.types.ts";
+import type { Template } from "#lib/types/template.types.ts";
+import type { UploadedFileData } from "#lib/types/upload.types.ts";
 
 export type Andel = { teller?: number; nevner?: number };
 
