@@ -4,7 +4,7 @@ const requireNonEmpty =
   (name: string) =>
   (value: string | undefined): string => {
     if (!value) {
-      throw new Error(`Environment variable ${name} is missing or empty. The app cannot start without it. Set it in .env locally, or in the App Service configuration when deployed.`);
+      throw new Error(`Environment variable ${name} is missing or empty. The app cannot start without it.`);
     }
     return value;
   };
