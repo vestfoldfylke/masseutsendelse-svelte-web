@@ -1,13 +1,13 @@
 <script lang="ts">
-  import { invalidateAll } from "$app/navigation";
-  import { fetchDispatchById, fetchMatrikkelEnrichment, saveDispatch, triggerAttachmentDownload } from "$lib/client/dispatchApi";
-  import { requestPdfPreview } from "$lib/client/templateApi";
-  import DispatchEditor from "$lib/components/DispatchEditor.svelte";
-  import DispatchMap from "$lib/components/Map.svelte";
-  import { prettifyDateTime } from "$lib/helpers";
-  import { uiState } from "$lib/state/uiState.svelte";
-  import type { Dispatch, DispatchStatus } from "$lib/types/dispatch.types";
-  import type { SortDirection } from "$lib/types/table.types";
+  import { fetchDispatchById, fetchMatrikkelEnrichment, saveDispatch, triggerAttachmentDownload } from "#lib/client/dispatchApi.ts";
+  import { requestPdfPreview } from "#lib/client/templateApi.ts";
+  import DispatchEditor from "#lib/components/DispatchEditor.svelte";
+  import DispatchMap from "#lib/components/Map.svelte";
+  import { prettifyDateTime } from "#lib/helpers.ts";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
+  import type { Dispatch, DispatchStatus } from "#lib/types/dispatch.types.ts";
+  import type { SortDirection } from "#lib/types/table.types.ts";
+  import { refreshAll } from "$app/navigation";
   import type { PageProps } from "./$types";
 
   let { data }: PageProps = $props();
@@ -138,7 +138,7 @@
   const handleSaveDispatch = async (dispatch: Dispatch): Promise<void> => {
     try {
       await saveDispatch(dispatch);
-      await invalidateAll();
+      await refreshAll();
     } catch (err) {
       uiState.globalError = err as never;
     }

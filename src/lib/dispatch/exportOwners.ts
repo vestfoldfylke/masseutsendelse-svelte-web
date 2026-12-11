@@ -1,6 +1,6 @@
 import exportFromJSON from "export-from-json";
-import { getFilenameDateTime } from "$lib/helpers";
-import type { MatrikkelUnit, Owner } from "$lib/types/dispatch.types";
+import { getFilenameDateTime } from "#lib/helpers.ts";
+import type { MatrikkelUnit, Owner } from "#lib/types/dispatch.types.ts";
 
 type ExportRow = Record<string, string | number>;
 

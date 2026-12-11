@@ -1,7 +1,7 @@
-import { AppError } from "$lib/errors/AppError";
-import type { Dispatch } from "$lib/types/dispatch.types";
-import type { MatrikkelEnhet } from "$lib/types/matrikkel.types";
-import type { EnrichedMatrikkelData, MatrikkelEnrichmentStreamEvent, MatrikkelProgress } from "$lib/types/matrikkelEnrichment.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import type { Dispatch } from "#lib/types/dispatch.types.ts";
+import type { MatrikkelEnhet } from "#lib/types/matrikkel.types.ts";
+import type { EnrichedMatrikkelData, MatrikkelEnrichmentStreamEvent, MatrikkelProgress } from "#lib/types/matrikkelEnrichment.types.ts";
 import { clientApiFetch } from "./apiFetch";
 
 type AttachmentDownloadResponse = {

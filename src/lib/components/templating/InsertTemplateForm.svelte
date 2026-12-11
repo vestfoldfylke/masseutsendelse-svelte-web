@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { AppError, type ErrorLike } from "$lib/errors/AppError";
+  import { AppError, type ErrorLike } from "#lib/errors/AppError.ts";
   import ErrorField from "../errors/ErrorField.svelte";
 
   type PlaceholderType = "string" | "multistring";

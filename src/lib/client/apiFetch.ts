@@ -1,5 +1,5 @@
-import { AppError } from "$lib/errors/AppError";
-import type { ApiErrorBody } from "$lib/types/api.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import type { ApiErrorBody } from "#lib/types/api.types.ts";
 
 export const clientApiFetch = async <T>(path: string, init?: RequestInit): Promise<T> => {
   const response: Response = await fetch(path, init);

@@ -1,7 +1,7 @@
-import { AppError } from "$lib/errors/AppError";
-import { removeKeys } from "$lib/objectUtils";
-import type { MatrikkelUnit, Owner } from "$lib/types/dispatch.types";
-import type { RawMatrikkelOwner } from "$lib/types/matrikkel.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { removeKeys } from "#lib/objectUtils.ts";
+import type { MatrikkelUnit, Owner } from "#lib/types/dispatch.types.ts";
+import type { RawMatrikkelOwner } from "#lib/types/matrikkel.types.ts";
 
 type MatrikkelItem = Record<string, unknown> & {
   _type?: string;

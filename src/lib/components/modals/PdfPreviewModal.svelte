@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { uiState } from "$lib/state/uiState.svelte";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
 
   let dialogElement: HTMLDialogElement | undefined = $state();
 

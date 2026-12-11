@@ -3,10 +3,10 @@
   import type { EditorOptions, MdNode, Editor as ToastEditor } from "@toast-ui/editor";
   import Sjablong from "@vtfk/sjablong";
   import { onMount, untrack } from "svelte";
-  import { decodeBase64, encodeBase64 } from "$lib/base64";
-  import type { ErrorLike } from "$lib/errors/AppError";
-  import { uiState } from "$lib/state/uiState.svelte";
-  import type { Template } from "$lib/types/template.types";
+  import { decodeBase64, encodeBase64 } from "#lib/base64.ts";
+  import type { ErrorLike } from "#lib/errors/AppError.ts";
+  import { uiState } from "#lib/state/uiState.svelte.ts";
+  import type { Template } from "#lib/types/template.types.ts";
   import ErrorField from "./errors/ErrorField.svelte";
   import SchemaFields from "./SchemaFields.svelte";
   import InsertTemplateForm from "./templating/InsertTemplateForm.svelte";

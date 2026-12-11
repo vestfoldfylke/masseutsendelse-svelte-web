@@ -1,10 +1,10 @@
 import type { RequestEvent } from "@sveltejs/kit";
-import { AppError } from "$lib/errors/AppError";
-import { getMatrikkelEnheterOwnerCentric } from "$lib/matrikkel/matrikkelUtils";
-import { getExcludedOwnerIds } from "$lib/server/config";
-import type { Dispatch, MatrikkelUnit, Owner, Ownership } from "$lib/types/dispatch.types";
-import type { MatrikkelEnhet, RawMatrikkelOwner } from "$lib/types/matrikkel.types";
-import type { EnrichedMatrikkelData, MatrikkelProgress } from "$lib/types/matrikkelEnrichment.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { getMatrikkelEnheterOwnerCentric } from "#lib/matrikkel/matrikkelUtils.ts";
+import { getExcludedOwnerIds } from "#lib/server/config.ts";
+import type { Dispatch, MatrikkelUnit, Owner, Ownership } from "#lib/types/dispatch.types.ts";
+import type { MatrikkelEnhet, RawMatrikkelOwner } from "#lib/types/matrikkel.types.ts";
+import type { EnrichedMatrikkelData, MatrikkelProgress } from "#lib/types/matrikkelEnrichment.types.ts";
 import { getBrregEntity } from "./api/brreg";
 import { getMatrikkelenheterFromPolygon, getMatrikkelStoreItems } from "./api/matrikkel";
 

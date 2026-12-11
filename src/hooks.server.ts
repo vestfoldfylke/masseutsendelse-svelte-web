@@ -1,8 +1,8 @@
-import type { Handle } from "@sveltejs/kit";
-import { dev } from "$app/environment";
-import { env } from "$env/dynamic/private";
-import { CLIENT_PRINCIPAL_HEADER, parseClientPrincipal } from "$lib/server/auth";
-import type { AuthenticatedUser, ClientPrincipal } from "$lib/types/auth.types";
+import type { Handle } from "@sveltejs/kit/hooks";
+import { CLIENT_PRINCIPAL_HEADER, parseClientPrincipal } from "#lib/server/auth.ts";
+import type { AuthenticatedUser, ClientPrincipal } from "#lib/types/auth.types.ts";
+import { dev } from "$app/env";
+import { DEV_ENTRA_OBJECT_ID } from "$app/env/private";
 
 /**
  * Local dev has no App Service in front, so there's never a real X-MS-CLIENT-PRINCIPAL header -
@@ -12,7 +12,7 @@ import type { AuthenticatedUser, ClientPrincipal } from "$lib/types/auth.types";
  * doesn't require a full Azure deployment to see.
  */
 const createDevUser = (): AuthenticatedUser => ({
-  id: env.DEV_ENTRA_OBJECT_ID || "fyll-inn-en-id-da",
+  id: DEV_ENTRA_OBJECT_ID || "fyll-inn-en-id-da",
   name: "Demo Demonsen",
   username: "demo.demonsen@example.com",
   department: "Utvikling",

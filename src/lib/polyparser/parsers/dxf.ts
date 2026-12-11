@@ -1,5 +1,5 @@
 import DxfParser from "dxf-parser";
-import type { PolygonShape } from "$lib/types/polyparser.types";
+import type { PolygonShape } from "#lib/types/polyparser.types.ts";
 import { AppError } from "../../errors/AppError";
 
 export const parse = (text: string): PolygonShape[] => {

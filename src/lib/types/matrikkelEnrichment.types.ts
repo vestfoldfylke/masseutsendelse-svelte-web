@@ -1,4 +1,4 @@
-import type { Dispatch, MatrikkelUnit, Owner } from "$lib/types/dispatch.types";
+import type { Dispatch, MatrikkelUnit, Owner } from "#lib/types/dispatch.types.ts";
 
 export type EnrichedMatrikkelData = {
   owners: Owner[];

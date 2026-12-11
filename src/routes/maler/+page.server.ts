@@ -1,7 +1,7 @@
 import { error } from "@sveltejs/kit";
-import { AppError } from "$lib/errors/AppError";
-import { getTemplates } from "$lib/server/api/templates";
-import type { Template } from "$lib/types/template.types";
+import { AppError } from "#lib/errors/AppError.ts";
+import { getTemplates } from "#lib/server/api/templates.ts";
+import type { Template } from "#lib/types/template.types.ts";
 import type { PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async (event) => {

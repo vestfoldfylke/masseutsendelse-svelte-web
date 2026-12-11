@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { ErrorLike } from "$lib/errors/AppError";
+  import type { ErrorLike } from "#lib/errors/AppError.ts";
 
   type Props = {
     error: ErrorLike;
