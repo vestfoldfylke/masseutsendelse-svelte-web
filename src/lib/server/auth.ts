@@ -150,8 +150,6 @@ export const getAccessTokenValue = async (event: RequestEvent): Promise<string |
   }
 
   const entries: EasyAuthMeEntry[] = await meResponse.json();
-  logger.info("No usable headerTokenValue found. Cookie found. Refresh token found. MeEntries found: {@MeEntries}", entries);
   const aadEntry: EasyAuthMeEntry | undefined = entries.find((entry: EasyAuthMeEntry) => entry.provider_name === "aad");
-  logger.info("No usable headerTokenValue found. Cookie found. Refresh token found. MeAadEntry found: {@MeAadEntry}", aadEntry);
   return aadEntry?.access_token ?? headerTokenValue ?? null;
 };
