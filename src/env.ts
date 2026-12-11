@@ -1,8 +1,13 @@
 import { defineEnvVars } from "@sveltejs/kit/env";
+import { building } from "$app/env";
 
+// The build's route analysis validates env vars too, but nothing reads them then (no prerendering), so CI can build without them.
 const requireNonEmpty =
   (name: string) =>
   (value: string | undefined): string => {
+    if (building) {
+      return value ?? "";
+    }
     if (!value) {
       throw new Error(`Environment variable ${name} is missing or empty. The app cannot start without it.`);
     }
